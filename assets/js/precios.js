@@ -8,16 +8,16 @@ window.MA_DATA = {
   whatsapp: "5491161573361",
   equipos: {
     "160": {
-      "12": { precio: 550000, amp: null },
-      "14": { precio: 550000, amp: null },
-      "16": { precio: 550000, amp: "63 A carga constante · picos de 70 A" },
-      "20": { precio: 590000, amp: "70 A carga constante · picos de 80 A" },
-      "25": { precio: 670000, amp: "80 A carga constante" }
+      "12": { precio: 580000, amp: null },
+      "14": { precio: 580000, amp: null },
+      "16": { precio: 580000, amp: "63 A carga constante · picos de 70 A" },
+      "20": { precio: 680000, amp: "70 A carga constante · picos de 80 A" },
+      "25": { precio: 790000, amp: "80 A carga constante" }
     },
     "110": {
-      "12": { precio: 580000, amp: null },
-      "14": { precio: 580000, amp: "60 A carga constante · picos de 65 A" },
-      "16": { precio: 600000, amp: null },
+      "12": { precio: 690000, amp: null },
+      "14": { precio: 690000, amp: "60 A carga constante · picos de 65 A" },
+      "16": { precio: null, amp: null },
       "20": { precio: null, amp: null },
       "25": { precio: null, amp: null }
     }
